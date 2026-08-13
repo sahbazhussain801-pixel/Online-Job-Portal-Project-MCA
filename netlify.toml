@@ -1,4 +1,3 @@
 [build]
   base = "."
-  command = "make all"
-  publish = "."
+  publish = "public"
